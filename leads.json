@@ -1,5 +1,33 @@
 [
   {
+    "n": 144,
+    "groom": "דוד",
+    "bride": "רייניץ",
+    "groomCity": "בת ים",
+    "brideCity": "בית שמש",
+    "date": "30.11 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
+    "n": 143,
+    "groom": "סוחר",
+    "bride": "קורן",
+    "groomCity": "בולאניי, צרפת",
+    "brideCity": "ברקת",
+    "date": "30.11 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
     "n": 142,
     "groom": "נוה",
     "bride": "בוקיעט",
