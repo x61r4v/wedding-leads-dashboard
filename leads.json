@@ -1,5 +1,61 @@
 [
   {
+    "n": 148,
+    "groom": "רוזן",
+    "bride": "נמירובסקי",
+    "groomCity": "מגשימים",
+    "brideCity": "נחלת הר חב\"ד",
+    "date": "2.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
+    "n": 147,
+    "groom": "בלויא",
+    "bride": "הכט",
+    "groomCity": "ביתר עילית",
+    "brideCity": "תל אביב",
+    "date": "2.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
+    "n": 146,
+    "groom": "הורביץ",
+    "bride": "לעבאוויטש",
+    "groomCity": "מונסי, ניו יורק",
+    "brideCity": "ירושלים",
+    "date": "2.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
+    "n": 145,
+    "groom": "גולדמן",
+    "bride": "שנהב",
+    "groomCity": "לוד",
+    "brideCity": "ירושלים",
+    "date": "2.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
     "n": 144,
     "groom": "דוד",
     "bride": "רייניץ",
