@@ -1,5 +1,33 @@
 [
   {
+    "n": 150,
+    "groom": "סוליש",
+    "bride": "קלמנוביץ",
+    "groomCity": "עמנואל",
+    "brideCity": "מגדל העמק",
+    "date": "8.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
+    "n": 149,
+    "groom": "אייזנברג",
+    "bride": "קריצ'בסקי",
+    "groomCity": "רחובות",
+    "brideCity": "כפר חב\"ד",
+    "date": "8.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
     "n": 148,
     "groom": "רוזן",
     "bride": "נמירובסקי",
