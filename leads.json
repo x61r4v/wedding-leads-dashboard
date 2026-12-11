@@ -1,5 +1,33 @@
 [
   {
+    "n": 153,
+    "groom": "גוטליב",
+    "bride": "וישצקי",
+    "groomCity": "ניקולאייב, אוקראינה",
+    "brideCity": "כפר חב\"ד",
+    "date": "11.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
+    "n": 152,
+    "groom": "גרוזמן",
+    "bride": "וויינר",
+    "groomCity": "צפת",
+    "brideCity": "בית שמש",
+    "date": "11.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
     "n": 151,
     "groom": "ביסברג",
     "bride": "כרמון",
