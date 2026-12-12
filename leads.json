@@ -1,5 +1,37 @@
 [
   {
+    "n": 155,
+    "groom": "עמרוסי",
+    "bride": "בן חורין",
+    "groomCity": "אלעד",
+    "brideCity": "קרית אתא",
+    "date": "12.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1396316/"
+      }
+    ]
+  },
+  {
+    "n": 154,
+    "groom": "אדרעי",
+    "bride": "גבאי",
+    "groomCity": "טוקיו, יפן",
+    "brideCity": "פתח תקווה",
+    "date": "12.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1396147/"
+      }
+    ]
+  },
+  {
     "n": 153,
     "groom": "גוטליב",
     "bride": "וישצקי",
@@ -10,6 +42,10 @@
       {
         "label": "חב״ד אונליין",
         "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1396317/"
       }
     ]
   },
@@ -24,6 +60,10 @@
       {
         "label": "חב״ד אונליין",
         "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1396219/"
       }
     ]
   },
@@ -38,6 +78,10 @@
       {
         "label": "חב״ד אונליין",
         "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1396065/"
       }
     ]
   },
@@ -52,6 +96,10 @@
       {
         "label": "חב״ד אונליין",
         "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1395134/"
       }
     ]
   },
@@ -66,6 +114,10 @@
       {
         "label": "חב״ד אונליין",
         "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1395135/"
       }
     ]
   },
@@ -2207,4 +2259,4 @@
     "groomCity": "ירושלים",
     "brideCity": "ביתר עילית"
   }
-]
+    ]
