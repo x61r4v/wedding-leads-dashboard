@@ -1,5 +1,51 @@
 [
   {
+    "n": 158,
+    "groom": "רוטשילד",
+    "bride": "גבאי",
+    "groomCity": "נס ציונה",
+    "brideCity": "נתניה",
+    "date": "14.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1398497/"
+      }
+    ]
+  },
+  {
+    "n": 157,
+    "groom": "אבקסיס",
+    "bride": "שוורצבורד",
+    "groomCity": "צרפת",
+    "brideCity": "בית שמש",
+    "date": "14.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1398496/"
+      }
+    ]
+  },
+  {
+    "n": 156,
+    "groom": "דנגור",
+    "bride": "קלוגר",
+    "groomCity": "ביתר עילית",
+    "brideCity": "ביתר עילית",
+    "date": "14.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1398495/"
+      }
+    ]
+  },
+  {
     "n": 155,
     "groom": "עמרוסי",
     "bride": "בן חורין",
@@ -2259,4 +2305,4 @@
     "groomCity": "ירושלים",
     "brideCity": "ביתר עילית"
   }
-    ]
+]
