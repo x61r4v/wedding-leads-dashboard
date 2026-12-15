@@ -1,5 +1,55 @@
 [
   {
+    "n": 161,
+    "groom": "לויוב",
+    "bride": "אוסטון",
+    "groomCity": "נתניה",
+    "brideCity": "וינה",
+    "date": "15.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
+    "n": 160,
+    "groom": "ברעם",
+    "bride": "זקלס",
+    "groomCity": "גמזו",
+    "brideCity": "נובוסיבירסק, רוסיה",
+    "date": "15.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1399023/"
+      }
+    ]
+  },
+  {
+    "n": 159,
+    "groom": "מישולובין",
+    "bride": "לרנר",
+    "groomCity": "נחלת הר חב\"ד",
+    "brideCity": "ראשון לציון",
+    "date": "15.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1399169/"
+      }
+    ]
+  },
+  {
     "n": 158,
     "groom": "רוטשילד",
     "bride": "גבאי",
