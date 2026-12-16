@@ -1,5 +1,37 @@
 [
   {
+    "n": 163,
+    "groom": "פליישר",
+    "bride": "פדלון",
+    "groomCity": "צפת",
+    "brideCity": "תל אביב",
+    "date": "16.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1399420/"
+      }
+    ]
+  },
+  {
+    "n": 162,
+    "groom": "רובינשטיין",
+    "bride": "מעטוף",
+    "groomCity": "נתניה",
+    "brideCity": "כפר חב\"ד",
+    "date": "16.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1399419/"
+      }
+    ]
+  },
+  {
     "n": 161,
     "groom": "לויוב",
     "bride": "אוסטון",
