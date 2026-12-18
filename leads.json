@@ -1,5 +1,41 @@
 [
   {
+    "n": 166,
+    "groom": "ישראלוביץ",
+    "bride": "דהן",
+    "groomCity": "ירושלים",
+    "brideCity": "אנטוורפן, בלגיה",
+    "date": "18.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1400417/"
+      }
+    ]
+  },
+  {
+    "n": 165,
+    "groom": "פקטור",
+    "bride": "פרימרמן",
+    "groomCity": "כפר חב\"ד",
+    "brideCity": "ניו יורק",
+    "date": "18.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1400416/"
+      }
+    ]
+  },
+  {
     "n": 164,
     "groom": "כץ",
     "bride": "אלפרוביץ",
@@ -10,6 +46,10 @@
       {
         "label": "חב״ד אונליין",
         "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1400418/"
       }
     ]
   },
