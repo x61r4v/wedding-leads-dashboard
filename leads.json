@@ -1,5 +1,41 @@
 [
   {
+    "n": 168,
+    "groom": "דוד",
+    "bride": "מרנץ",
+    "groomCity": "כפר הנגיד",
+    "brideCity": "כפר חב\"ד",
+    "date": "21.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1400993/"
+      }
+    ]
+  },
+  {
+    "n": 167,
+    "groom": "קפלן",
+    "bride": "פרידמן",
+    "groomCity": "ראשון לציון",
+    "brideCity": "צפת",
+    "date": "21.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1401031/"
+      }
+    ]
+  },
+  {
     "n": 166,
     "groom": "ישראלוביץ",
     "bride": "דהן",
