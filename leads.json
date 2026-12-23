@@ -1,5 +1,37 @@
 [
   {
+    "n": 170,
+    "groom": "מיפעי",
+    "bride": "מיפעי",
+    "groomCity": "כפר חב\"ד",
+    "brideCity": "מושב ברקת",
+    "date": "23.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1401528/"
+      }
+    ]
+  },
+  {
+    "n": 169,
+    "groom": "אנגלסמן",
+    "bride": "הניג",
+    "groomCity": "בני ברק",
+    "brideCity": "ירושלים",
+    "date": "23.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1401491/"
+      }
+    ]
+  },
+  {
     "n": 168,
     "groom": "דוד",
     "bride": "מרנץ",
