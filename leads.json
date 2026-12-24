@@ -1,5 +1,73 @@
 [
   {
+    "n": 174,
+    "groom": "צדוק",
+    "bride": "דגן",
+    "groomCity": "ברקת",
+    "brideCity": "תל אביב",
+    "date": "24.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1529393/"
+      }
+    ]
+  },
+  {
+    "n": 173,
+    "groom": "חורי",
+    "bride": "אטל",
+    "groomCity": "צפת",
+    "brideCity": "נתניה",
+    "date": "24.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1518912/"
+      }
+    ]
+  },
+  {
+    "n": 172,
+    "groom": "הענדל",
+    "bride": "רוט",
+    "groomCity": "אור יהודה",
+    "brideCity": "באר שבע",
+    "date": "24.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1489273/"
+      }
+    ]
+  },
+  {
+    "n": 171,
+    "groom": "אוריאן",
+    "bride": "ערד",
+    "groomCity": "קריית מלאכי",
+    "brideCity": "רחובות",
+    "date": "24.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1489274/"
+      }
+    ]
+  },
+  {
     "n": 170,
     "groom": "מיפעי",
     "bride": "מיפעי",
@@ -7,6 +75,10 @@
     "brideCity": "מושב ברקת",
     "date": "23.12 · סריקה יומית",
     "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
       {
         "label": "chabad.info",
         "url": "https://chabad.info/mazal_tov/1401528/"
