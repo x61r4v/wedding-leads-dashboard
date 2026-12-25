@@ -1,5 +1,33 @@
 [
   {
+    "n": 176,
+    "groom": "פרסי",
+    "bride": "קשני",
+    "groomCity": "ראשון לציון",
+    "brideCity": "ראשון לציון",
+    "date": "25.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1562341/"
+      }
+    ]
+  },
+  {
+    "n": 175,
+    "groom": "אוחנה",
+    "bride": "עמר",
+    "groomCity": "עפולה",
+    "brideCity": "מעלות",
+    "date": "25.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "chabad.info",
+        "url": "https://chabad.info/mazal_tov/1562339/"
+      }
+    ]
+  },
+  {
     "n": 174,
     "groom": "צדוק",
     "bride": "דגן",
