@@ -1,5 +1,19 @@
 [
   {
+    "n": 177,
+    "groom": "בורגן",
+    "bride": "אלפרוביץ",
+    "groomCity": "כפר חב\"ד",
+    "brideCity": "כפר חב\"ד",
+    "date": "26.12 · סריקה יומית",
+    "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      }
+    ]
+  },
+  {
     "n": 176,
     "groom": "פרסי",
     "bride": "קשני",
@@ -7,6 +21,10 @@
     "brideCity": "ראשון לציון",
     "date": "25.12 · סריקה יומית",
     "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
       {
         "label": "chabad.info",
         "url": "https://chabad.info/mazal_tov/1562341/"
@@ -22,6 +40,10 @@
     "date": "25.12 · סריקה יומית",
     "sources": [
       {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
+      {
         "label": "chabad.info",
         "url": "https://chabad.info/mazal_tov/1562339/"
       }
@@ -35,6 +57,10 @@
     "brideCity": "תל אביב",
     "date": "24.12 · סריקה יומית",
     "sources": [
+      {
+        "label": "חב״ד אונליין",
+        "url": "https://col.org.il/mazlat"
+      },
       {
         "label": "chabad.info",
         "url": "https://chabad.info/mazal_tov/1529393/"
